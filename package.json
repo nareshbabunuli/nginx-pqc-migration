@@ -1,0 +1,40 @@
+{
+  "author": "Naresh Nuli",
+  "bin": {
+    "nginx-pqc-migration": "./bin/nginx-pqc-migration.js"
+  },
+  "description": "Migrate a classical Nginx TLS config to post-quantum TLS: ML-DSA-44 certificate + X25519MLKEM768 key exchange, TLS 1.3 only. Dry-run by default.",
+  "engines": {
+    "node": ">=18",
+    "python": ">=3.10"
+  },
+  "files": [
+    "bin/",
+    "python/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://www.replanzo.com",
+  "keywords": [
+    "nginx",
+    "post-quantum",
+    "pqc",
+    "ml-dsa",
+    "ml-kem",
+    "tls",
+    "openssl"
+  ],
+  "license": "MIT",
+  "name": "nginx-pqc-migration",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nareshbabunuli/nginx-pqc-migration.git"
+  },
+  "scripts": {
+    "check": "node bin/nginx-pqc-migration.js check",
+    "test": "python3 python/tests/test_nginx_migrate.py -v",
+    "test:node": "node bin/nginx-pqc-migration.js --help"
+  },
+  "version": "0.3.0"
+}
